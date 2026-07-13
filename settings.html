@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الإعدادات — رواج</title>
+  <meta name="description" content="إعدادات الحساب والعلامة التجارية">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%235B4DF5'/><path d='M28 66 L50 30 L60 48 L68 38 L74 66 Z' fill='white'/></svg>">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body class="dash-body">
+  <div class="dash-topbar">
+    <a href="index.html" class="logo" style="font-size: 1.15rem;">
+      <span class="logo-mark" style="width: 32px; height: 32px;" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-10 4 7 3-4 5 7"/></svg>
+      </span>
+      رواج
+    </a>
+    <button id="sideToggle" aria-label="فتح القائمة الجانبية" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+
+  <div class="dash-layout">
+    <aside class="side" id="sideNav" aria-label="التنقل في لوحة التحكم">
+      <a href="index.html" class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-10 4 7 3-4 5 7"/></svg>
+        </span>
+        رواج
+      </a>
+
+      <span class="side-label">الرئيسية</span>
+      <a href="dashboard.html" class="side-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="2"/><rect x="14" y="3" width="7" height="5" rx="2"/><rect x="14" y="12" width="7" height="9" rx="2"/><rect x="3" y="16" width="7" height="5" rx="2"/></svg>
+        لوحة التحكم
+      </a>
+      <a href="calendar.html" class="side-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>
+        تقويم المحتوى
+      </a>
+      <a href="studio.html" class="side-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 6.9L21 11.2l-6.6 2.3L12 20.5l-2.4-7L3 11.2l6.6-2.3z"/></svg>
+        استوديو الذكاء
+      </a>
+      <a href="inbox.html" class="side-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-8.5 8.5 8.5 8.5 0 0 1-4-1L3 20l1-5.5a8.5 8.5 0 1 1 17-3z"/></svg>
+        صندوق الوارد
+        <span class="badge">٨</span>
+      </a>
+      <a href="analytics.html" class="side-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-6 4 4 5-8"/></svg>
+        التحليلات
+      </a>
+
+      <span class="side-label">الإدارة</span>
+      <a href="channels.html" class="side-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+        القنوات المرتبطة
+      </a>
+      <a href="settings.html" class="side-link active">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        الإعدادات
+      </a>
+    </aside>
+
+    <main class="dash-main">
+      <div class="dash-head">
+        <div>
+          <h1>الإعدادات</h1>
+          <p>تخصيص تفضيلات حسابك وعلامتك التجارية.</p>
+        </div>
+      </div>
+
+      <div class="two-col" style="grid-template-columns: 1fr 2fr;">
+        <section class="panel" style="margin-bottom: 0; padding: 0;">
+          <div style="display: flex; flex-direction: column;">
+            <a href="#" style="padding: 16px 24px; border-bottom: 1px solid var(--border); display: block; font-weight: 700; color: var(--brand); background: var(--surface);">
+              إعدادات الحساب
+            </a>
+            <a href="#" style="padding: 16px 24px; border-bottom: 1px solid var(--border); display: block; color: var(--text);">
+              ملف العلامة التجارية
+            </a>
+            <a href="#" style="padding: 16px 24px; border-bottom: 1px solid var(--border); display: block; color: var(--text);">
+              الإشعارات
+            </a>
+            <a href="#" style="padding: 16px 24px; display: block; color: var(--text);">
+              الفوترة والاشتراك
+            </a>
+          </div>
+        </section>
+
+        <section class="panel" style="margin-bottom: 0;">
+          <div class="panel-head" style="margin-bottom: 24px;">
+            <h2>إعدادات الحساب</h2>
+          </div>
+          
+          <div style="display: flex; flex-direction: column; gap: 20px;">
+            <div>
+              <label style="display: block; font-weight: 700; font-size: 0.9rem; margin-bottom: 8px;">الاسم الكامل</label>
+              <input type="text" value="مدير الحساب" style="width: 100%; padding: 12px 16px; border: 1px solid var(--border); border-radius: 8px; font-family: inherit;">
+            </div>
+            
+            <div>
+              <label style="display: block; font-weight: 700; font-size: 0.9rem; margin-bottom: 8px;">البريد الإلكتروني</label>
+              <input type="email" value="admin@yourbrand.com" style="width: 100%; padding: 12px 16px; border: 1px solid var(--border); border-radius: 8px; font-family: inherit;" dir="ltr">
+            </div>
+
+            <div>
+              <label style="display: block; font-weight: 700; font-size: 0.9rem; margin-bottom: 8px;">اللغة</label>
+              <select style="width: 100%; padding: 12px 16px; border: 1px solid var(--border); border-radius: 8px; font-family: inherit;">
+                <option value="ar" selected>العربية</option>
+                <option value="en">English</option>
+              </select>
+            </div>
+
+            <div style="padding-top: 16px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; gap: 12px;">
+              <button class="btn btn-ghost">إلغاء</button>
+              <button class="btn btn-brand">حفظ التغييرات</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+    <span id="toastMsg"></span>
+  </div>
+
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

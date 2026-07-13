@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>التحليلات — رواج</title>
+  <meta name="description" content="إحصائيات وتحليلات الأداء">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%235B4DF5'/><path d='M28 66 L50 30 L60 48 L68 38 L74 66 Z' fill='white'/></svg>">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body class="dash-body">
+  <div class="dash-topbar">
+    <a href="index.html" class="logo" style="font-size: 1.15rem;">
+      <span class="logo-mark" style="width: 32px; height: 32px;" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-10 4 7 3-4 5 7"/></svg>
+      </span>
+      رواج
+    </a>
+    <button id="sideToggle" aria-label="فتح القائمة الجانبية" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+
+  <div class="dash-layout">
+    <aside class="side" id="sideNav" aria-label="التنقل في لوحة التحكم">
+      <a href="index.html" class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-10 4 7 3-4 5 7"/></svg>
+        </span>
+        رواج
+      </a>
+
+      <span class="side-label">الرئيسية</span>
+      <a href="dashboard.html" class="side-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="2"/><rect x="14" y="3" width="7" height="5" rx="2"/><rect x="14" y="12" width="7" height="9" rx="2"/><rect x="3" y="16" width="7" height="5" rx="2"/></svg>
+        لوحة التحكم
+      </a>
+      <a href="calendar.html" class="side-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>
+        تقويم المحتوى
+      </a>
+      <a href="studio.html" class="side-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 6.9L21 11.2l-6.6 2.3L12 20.5l-2.4-7L3 11.2l6.6-2.3z"/></svg>
+        استوديو الذكاء
+      </a>
+      <a href="inbox.html" class="side-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-8.5 8.5 8.5 8.5 0 0 1-4-1L3 20l1-5.5a8.5 8.5 0 1 1 17-3z"/></svg>
+        صندوق الوارد
+        <span class="badge">٨</span>
+      </a>
+      <a href="analytics.html" class="side-link active">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-6 4 4 5-8"/></svg>
+        التحليلات
+      </a>
+
+      <span class="side-label">الإدارة</span>
+      <a href="channels.html" class="side-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+        القنوات المرتبطة
+      </a>
+      <a href="settings.html" class="side-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        الإعدادات
+      </a>
+    </aside>
+
+    <main class="dash-main">
+      <div class="dash-head">
+        <div>
+          <h1>التحليلات</h1>
+          <p>أداء علامتك التجارية في جميع القنوات.</p>
+        </div>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi">
+          <div class="kpi-top">
+            <span>إجمالي الوصول</span>
+            <span class="kpi-icon" style="background: var(--primary-soft); color: var(--primary);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+          </div>
+          <b>٨٤٫٢ ألف</b>
+          <span class="delta up">▲ ٢٣٪ عن الأسبوع الماضي</span>
+        </div>
+        <div class="kpi">
+          <div class="kpi-top">
+            <span>التفاعل</span>
+            <span class="kpi-icon" style="background: var(--accent-soft); color: var(--accent);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-10-9.2C.4 8.5 2.4 5 5.8 5c2 0 3.4 1.1 4.2 2.4h4c.8-1.3 2.2-2.4 4.2-2.4 3.4 0 5.4 3.5 3.8 6.8C19.5 16.4 12 21 12 21z"/></svg></span>
+          </div>
+          <b>٦٬٤٥٠</b>
+          <span class="delta up">▲ ٣١٪ عن الأسبوع الماضي</span>
+        </div>
+        <div class="kpi">
+          <div class="kpi-top">
+            <span>متابعون جدد</span>
+            <span class="kpi-icon" style="background: var(--teal-soft); color: #0F766E;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></span>
+          </div>
+          <b>+١٬٢٨٤</b>
+          <span class="delta up">▲ ١٨٪ عن الأسبوع الماضي</span>
+        </div>
+        <div class="kpi">
+          <div class="kpi-top">
+            <span>معدل التحويل</span>
+            <span class="kpi-icon" style="background: var(--amber-soft); color: #B45309;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
+          </div>
+          <b>٣٫٢٪</b>
+          <span class="delta up">▲ ٥٪ عن الأسبوع الماضي</span>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <section class="panel" style="margin-bottom: 0;">
+          <div class="panel-head">
+            <h2>نمو المتابعين</h2>
+          </div>
+          <div style="height: 300px; display: flex; align-items: flex-end; gap: 12px; padding-top: 24px;">
+            <div style="flex: 1; background: var(--primary-soft); height: 40%; border-radius: 8px 8px 0 0;"></div>
+            <div style="flex: 1; background: var(--primary-soft); height: 50%; border-radius: 8px 8px 0 0;"></div>
+            <div style="flex: 1; background: var(--primary-soft); height: 65%; border-radius: 8px 8px 0 0;"></div>
+            <div style="flex: 1; background: var(--primary-soft); height: 60%; border-radius: 8px 8px 0 0;"></div>
+            <div style="flex: 1; background: var(--primary-soft); height: 80%; border-radius: 8px 8px 0 0;"></div>
+            <div style="flex: 1; background: var(--primary); height: 100%; border-radius: 8px 8px 0 0;"></div>
+          </div>
+          <div style="display: flex; justify-content: space-between; margin-top: 12px; color: var(--text-light); font-size: 0.9rem;">
+            <span>يناير</span>
+            <span>فبراير</span>
+            <span>مارس</span>
+            <span>أبريل</span>
+            <span>مايو</span>
+            <span>يونيو</span>
+          </div>
+        </section>
+
+        <section class="panel" style="margin-bottom: 0;">
+          <div class="panel-head">
+            <h2>التركيبة السكانية</h2>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 16px;">
+            <div>
+              <div style="display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 0.9rem;">
+                <span>١٨-٢٤ سنة</span>
+                <b>٤٥٪</b>
+              </div>
+              <div style="height: 8px; background: var(--border); border-radius: 4px; overflow: hidden;">
+                <div style="height: 100%; width: 45%; background: var(--primary);"></div>
+              </div>
+            </div>
+            <div>
+              <div style="display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 0.9rem;">
+                <span>٢٥-٣٤ سنة</span>
+                <b>٣٠٪</b>
+              </div>
+              <div style="height: 8px; background: var(--border); border-radius: 4px; overflow: hidden;">
+                <div style="height: 100%; width: 30%; background: var(--accent);"></div>
+              </div>
+            </div>
+            <div>
+              <div style="display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 0.9rem;">
+                <span>٣٥-٤٤ سنة</span>
+                <b>١٥٪</b>
+              </div>
+              <div style="height: 8px; background: var(--border); border-radius: 4px; overflow: hidden;">
+                <div style="height: 100%; width: 15%; background: #0F766E;"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+    <span id="toastMsg"></span>
+  </div>
+
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>
